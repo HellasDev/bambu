@@ -1,0 +1,18 @@
+# Bambu Yoru for starship
+# [palettes.bambu_yoru] below — then set `palette = "bambu_yoru"`
+
+[palettes.bambu_yoru]
+bg = "#080d11"
+fg = "#ddd7ca"
+surface0 = "#11151b"
+surface1 = "#191f25"
+surface2 = "#232a30"
+muted = "#54595e"
+comment = "#646a70"
+accent = "#74a0d7"
+success = "#82b777"
+warning = "#d2a450"
+error = "#e57972"
+info = "#5cb2c0"
+purple = "#a190d7"
+pink = "#d292bc"

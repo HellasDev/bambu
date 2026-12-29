@@ -1,0 +1,73 @@
+*bambu.txt*  A production-grade, perceptually uniform colorscheme family
+
+==============================================================================
+CONTENTS                                                      *bambu-contents*
+
+  1. Introduction ........................................... |bambu-intro|
+  2. Flavors ............................................... |bambu-flavors|
+  3. Configuration ......................................... |bambu-setup|
+  4. Commands .............................................. |bambu-commands|
+  5. Palette / API ......................................... |bambu-palette|
+  6. License ............................................... |bambu-license|
+
+==============================================================================
+1. INTRODUCTION                                                 *bambu-intro*
+
+Bambu is a color scheme for Neovim built on a small semantic palette defined
+in OKLCH.  All three flavors share the same hue skeleton and token names, so
+highlight groups are generated from the same table.  There are no external
+dependencies.
+
+==============================================================================
+2. FLAVORS                                                   *bambu-flavors*
+
+  *bambu-yoru*      Yoru   — deep night. Near-black indigo surfaces with warm
+                            parchment text.
+  *bambu-kiri*      Kiri   — dim mist. Lifted surfaces and softer contrast for
+                            long sessions.
+  *bambu-washi*     Washi  — warm washi paper. Caramel beige surfaces with
+                            cool indigo-slate text.
+
+==============================================================================
+3. CONFIGURATION                                               *bambu-setup*
+
+                                                              *bambu.setup()*
+require("bambu").setup({
+  flavor = "yoru",   -- "yoru" | "kiri" | "washi" (default: "yoru")
+})
+
+Use the colorscheme command after setup: >
+
+  :colorscheme bambu
+
+
+
+==============================================================================
+4. COMMANDS                                                  *bambu-commands*
+
+  :colorscheme bambu-yoru
+  :colorscheme bambu-kiri
+  :colorscheme bambu-washi
+
+  Pick a flavor directly (equivalent to `require("bambu").load(<flavor>)`).
+
+==============================================================================
+5. PALETTE / API                                              *bambu-palette*
+
+                                                              *bambu.colors()*
+require("bambu").colors()            -- colors of the active flavor
+require("bambu").colors("washi")     -- specific flavor
+
+                                                              *bambu.flavors*
+require("bambu").flavors             -- all flavors and their colors
+
+
+Each color set exposes the 24 semantic tokens: crust, mantle, base, surface0,
+surface1, surface2, text, subtext1, subtext0, overlay2, overlay1, overlay0,
+vermilion, persimmon, kintsugi, bamboo, moss, jade, mizu, ai_indigo, fujii,
+sakura, ume, sand.
+
+==============================================================================
+6. LICENSE                                                     *bambu-license*
+
+MIT license — see the LICENSE file in the repository.

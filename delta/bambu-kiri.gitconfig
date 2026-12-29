@@ -1,0 +1,21 @@
+# Bambu Kiri for delta (git-delta)
+# git config --include ~/.config/git/bambu-kiri.gitconfig
+[delta "bambu-kiri"]
+    features = line-numbers decorations
+    syntax-theme = none
+    plus-style = "#80b175" "#1c2127"
+    minus-style = "#dd766f" "#1c2127"
+    plus-emph-style = "#13181d" "#80b175"
+    minus-emph-style = "#13181d" "#dd766f"
+    file-style = "#729bcf" bold
+    file-decoration-style = "#729bcf" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#5bb19b" box ul
+    commit-style = raw
+    commit-decoration-style = "#cca051" box ul
+    commit-file-style = "#729bcf"
+    line-numbers-left-style = "#575b60"
+    line-numbers-right-style = "#575b60"
+    line-numbers-plus-style = "#80b175"
+    line-numbers-minus-style = "#dd766f"
+    line-numbers-zero-style = "#575b60"

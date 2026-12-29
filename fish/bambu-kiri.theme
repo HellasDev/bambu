@@ -1,0 +1,32 @@
+# Bambu Kiri for fish shell
+# Copy to ~/.config/fish/themes/bambu-kiri.theme
+
+fish_color_normal #d9d4c9
+fish_color_command #9d8cd0
+fish_color_keyword #9d8cd0
+fish_color_quote #80b175
+fish_color_redirection #5dacba
+fish_color_end #c5a077
+fish_color_error #dd766f
+fish_color_param #5dacba
+fish_color_comment #676c72
+fish_color_selection --background=#252b31
+fish_color_operator #5bb19b
+fish_color_escape #cb8eb6
+fish_color_autosuggestion #575b60
+fish_color_cwd #729bcf
+fish_color_user #80b175
+fish_color_host #729bcf
+fish_color_host_remote #cca051
+fish_color_cancel #dd766f
+fish_color_search_match --background=#252b31
+fish_color_valid_path --underline
+fish_color_history_current --bold
+fish_pager_color_progress #575b60
+fish_pager_color_background #13181d
+fish_pager_color_prefix #cca051
+fish_pager_color_completion #d9d4c9
+fish_pager_color_description #8c8981
+fish_pager_color_selected_background --background=#252b31
+fish_pager_color_selected_prefix #cca051
+fish_pager_color_selected_completion #d9d4c9

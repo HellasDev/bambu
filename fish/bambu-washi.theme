@@ -1,0 +1,32 @@
+# Bambu Washi for fish shell
+# Copy to ~/.config/fish/themes/bambu-washi.theme
+
+fish_color_normal #17232f
+fish_color_command #53388a
+fish_color_keyword #53388a
+fish_color_quote #135600
+fish_color_redirection #005062
+fish_color_end #6f4100
+fish_color_error #8d131b
+fish_color_param #005062
+fish_color_comment #5d646c
+fish_color_selection --background=#dcc7ab
+fish_color_operator #00553f
+fish_color_escape #742c60
+fish_color_autosuggestion #7c8289
+fish_color_cwd #134b8b
+fish_color_user #135600
+fish_color_host #134b8b
+fish_color_host_remote #724000
+fish_color_cancel #8d131b
+fish_color_search_match --background=#dcc7ab
+fish_color_valid_path --underline
+fish_color_history_current --bold
+fish_pager_color_progress #7c8289
+fish_pager_color_background #caae88
+fish_pager_color_prefix #724000
+fish_pager_color_completion #17232f
+fish_pager_color_description #535c65
+fish_pager_color_selected_background --background=#dcc7ab
+fish_pager_color_selected_prefix #724000
+fish_pager_color_selected_completion #17232f

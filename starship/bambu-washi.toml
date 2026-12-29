@@ -1,0 +1,18 @@
+# Bambu Washi for starship
+# [palettes.bambu_washi] below — then set `palette = "bambu_washi"`
+
+[palettes.bambu_washi]
+bg = "#caae88"
+fg = "#17232f"
+surface0 = "#d3bb9c"
+surface1 = "#dcc7ab"
+surface2 = "#e6d3b9"
+muted = "#7c8289"
+comment = "#5d646c"
+accent = "#134b8b"
+success = "#135600"
+warning = "#724000"
+error = "#8d131b"
+info = "#005062"
+purple = "#53388a"
+pink = "#742c60"

@@ -1,0 +1,23 @@
+# Bambu Kiri for Ghostty
+background = #13181d
+foreground = #d9d4c9
+cursor-color = #d9d4c9
+cursor-text = #13181d
+selection-background = #252b31
+selection-foreground = #d9d4c9
+palette = 0=#070a0e
+palette = 1=#dd766f
+palette = 2=#80b175
+palette = 3=#cca051
+palette = 4=#729bcf
+palette = 5=#b681c2
+palette = 6=#5dacba
+palette = 7=#d9d4c9
+palette = 8=#575b60
+palette = 9=#da8757
+palette = 10=#69a980
+palette = 11=#c5a077
+palette = 12=#5dacba
+palette = 13=#cb8eb6
+palette = 14=#5bb19b
+palette = 15=#aca79e

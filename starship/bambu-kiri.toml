@@ -1,0 +1,18 @@
+# Bambu Kiri for starship
+# [palettes.bambu_kiri] below — then set `palette = "bambu_kiri"`
+
+[palettes.bambu_kiri]
+bg = "#13181d"
+fg = "#d9d4c9"
+surface0 = "#1c2127"
+surface1 = "#252b31"
+surface2 = "#30363d"
+muted = "#575b60"
+comment = "#676c72"
+accent = "#729bcf"
+success = "#80b175"
+warning = "#cca051"
+error = "#dd766f"
+info = "#5dacba"
+purple = "#9d8cd0"
+pink = "#cb8eb6"

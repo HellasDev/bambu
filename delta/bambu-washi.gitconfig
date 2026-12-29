@@ -1,0 +1,21 @@
+# Bambu Washi for delta (git-delta)
+# git config --include ~/.config/git/bambu-washi.gitconfig
+[delta "bambu-washi"]
+    features = line-numbers decorations
+    syntax-theme = none
+    plus-style = "#135600" "#d3bb9c"
+    minus-style = "#8d131b" "#d3bb9c"
+    plus-emph-style = "#caae88" "#135600"
+    minus-emph-style = "#caae88" "#8d131b"
+    file-style = "#134b8b" bold
+    file-decoration-style = "#134b8b" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#00553f" box ul
+    commit-style = raw
+    commit-decoration-style = "#724000" box ul
+    commit-file-style = "#134b8b"
+    line-numbers-left-style = "#7c8289"
+    line-numbers-right-style = "#7c8289"
+    line-numbers-plus-style = "#135600"
+    line-numbers-minus-style = "#8d131b"
+    line-numbers-zero-style = "#7c8289"

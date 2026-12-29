@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-label="Bambu Yoru preview">
+<rect width="880" height="340" rx="12" fill="#080d11"/>
+<rect x="0" y="0" width="880" height="36" rx="12" fill="#11151b"/>
+<rect x="0" y="24" width="880" height="12" fill="#11151b"/>
+<circle cx="22" cy="18" r="6" fill="#e57972"/>
+<circle cx="42" cy="18" r="6" fill="#d2a450"/>
+<circle cx="62" cy="18" r="6" fill="#82b777"/>
+<text x="90" y="23" font-family="ui-monospace, monospace" font-size="13" fill="#afaaa0">bambu · yoru.lua</text>
+<text x="30" y="70" font-family="ui-monospace, monospace" font-size="13" fill="#646a70">-- Bambu Yoru (dark)</text>
+<text x="30" y="95" font-family="ui-monospace, monospace" font-size="13" fill="#a190d7">local</text><text x="70" y="95" font-family="ui-monospace, monospace" font-size="13" fill="#ddd7ca"> M </text><text x="100" y="95" font-family="ui-monospace, monospace" font-size="13" fill="#5bb7a0">=</text><text x="116" y="95" font-family="ui-monospace, monospace" font-size="13" fill="#cba478"> {}</text>
+<text x="30" y="120" font-family="ui-monospace, monospace" font-size="13" fill="#a190d7">function</text><text x="100" y="120" font-family="ui-monospace, monospace" font-size="13" fill="#74a0d7"> M.setup</text><text x="166" y="120" font-family="ui-monospace, monospace" font-size="13" fill="#cba478">(opts)</text>
+<text x="50" y="145" font-family="ui-monospace, monospace" font-size="13" fill="#d2a450">local</text><text x="100" y="145" font-family="ui-monospace, monospace" font-size="13" fill="#ddd7ca"> flavor </text><text x="160" y="145" font-family="ui-monospace, monospace" font-size="13" fill="#5bb7a0">=</text><text x="176" y="145" font-family="ui-monospace, monospace" font-size="13" fill="#82b777"> "yoru"</text>
+<rect x="30" y="168" width="400" height="24" rx="4" fill="#191f25"/>
+<text x="40" y="185" font-family="ui-monospace, monospace" font-size="13" fill="#ddd7ca">-- selected line (Visual)</text>
+<text x="30" y="215" font-family="ui-monospace, monospace" font-size="13" fill="#e57972">error</text><text x="80" y="215" font-family="ui-monospace, monospace" font-size="13" fill="#ddd7ca">: </text><text x="95" y="215" font-family="ui-monospace, monospace" font-size="13" fill="#646a70">"missing token"</text>
+<rect x="30" y="245" width="40" height="40" rx="5" fill="#020406"/>
+<text x="50.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c0</text>
+<rect x="78" y="245" width="40" height="40" rx="5" fill="#e57972"/>
+<text x="98.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c1</text>
+<rect x="126" y="245" width="40" height="40" rx="5" fill="#82b777"/>
+<text x="146.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c2</text>
+<rect x="174" y="245" width="40" height="40" rx="5" fill="#d2a450"/>
+<text x="194.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c3</text>
+<rect x="222" y="245" width="40" height="40" rx="5" fill="#74a0d7"/>
+<text x="242.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c4</text>
+<rect x="270" y="245" width="40" height="40" rx="5" fill="#bc85c9"/>
+<text x="290.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c5</text>
+<rect x="318" y="245" width="40" height="40" rx="5" fill="#5cb2c0"/>
+<text x="338.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c6</text>
+<rect x="366" y="245" width="40" height="40" rx="5" fill="#ddd7ca"/>
+<text x="386.0" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c7</text>
+<rect x="30" y="297" width="40" height="40" rx="5" fill="#54595e"/>
+<text x="50.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c8</text>
+<rect x="78" y="297" width="40" height="40" rx="5" fill="#e18a58"/>
+<text x="98.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c9</text>
+<rect x="126" y="297" width="40" height="40" rx="5" fill="#6aaf83"/>
+<text x="146.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c10</text>
+<rect x="174" y="297" width="40" height="40" rx="5" fill="#cba478"/>
+<text x="194.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c11</text>
+<rect x="222" y="297" width="40" height="40" rx="5" fill="#5cb2c0"/>
+<text x="242.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c12</text>
+<rect x="270" y="297" width="40" height="40" rx="5" fill="#d292bc"/>
+<text x="290.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c13</text>
+<rect x="318" y="297" width="40" height="40" rx="5" fill="#5bb7a0"/>
+<text x="338.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c14</text>
+<rect x="366" y="297" width="40" height="40" rx="5" fill="#afaaa0"/>
+<text x="386.0" y="349" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#54595e">c15</text>
+<rect x="620" y="70" width="40" height="40" rx="5" fill="#020406" stroke="#232a30" stroke-width="1"/>
+<text x="640" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#54595e">crust</text>
+<rect x="668" y="70" width="40" height="40" rx="5" fill="#04070a" stroke="#232a30" stroke-width="1"/>
+<text x="688" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#54595e">mantle</text>
+<rect x="716" y="70" width="40" height="40" rx="5" fill="#11151b" stroke="#232a30" stroke-width="1"/>
+<text x="736" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#54595e">surface0</text>
+<rect x="764" y="70" width="40" height="40" rx="5" fill="#191f25" stroke="#232a30" stroke-width="1"/>
+<text x="784" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#54595e">surface1</text>
+<rect x="812" y="70" width="40" height="40" rx="5" fill="#232a30" stroke="#232a30" stroke-width="1"/>
+<text x="832" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#54595e">surface2</text>
+<rect x="620" y="160" width="14" height="14" rx="3" fill="#e57972"/>
+<text x="640" y="171" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">vermilion</text>
+<rect x="620" y="186" width="14" height="14" rx="3" fill="#e18a58"/>
+<text x="640" y="197" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">persimmon</text>
+<rect x="620" y="212" width="14" height="14" rx="3" fill="#d2a450"/>
+<text x="640" y="223" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">kintsugi</text>
+<rect x="620" y="238" width="14" height="14" rx="3" fill="#82b777"/>
+<text x="640" y="249" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">bamboo</text>
+<rect x="620" y="264" width="14" height="14" rx="3" fill="#6aaf83"/>
+<text x="640" y="275" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">moss</text>
+<rect x="620" y="290" width="14" height="14" rx="3" fill="#5bb7a0"/>
+<text x="640" y="301" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">jade</text>
+<rect x="740" y="160" width="14" height="14" rx="3" fill="#5cb2c0"/>
+<text x="760" y="171" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">mizu</text>
+<rect x="740" y="186" width="14" height="14" rx="3" fill="#74a0d7"/>
+<text x="760" y="197" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">ai_indigo</text>
+<rect x="740" y="212" width="14" height="14" rx="3" fill="#a190d7"/>
+<text x="760" y="223" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">fujii</text>
+<rect x="740" y="238" width="14" height="14" rx="3" fill="#d292bc"/>
+<text x="760" y="249" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">sakura</text>
+<rect x="740" y="264" width="14" height="14" rx="3" fill="#bc85c9"/>
+<text x="760" y="275" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">ume</text>
+<rect x="740" y="290" width="14" height="14" rx="3" fill="#cba478"/>
+<text x="760" y="301" font-family="ui-monospace, monospace" font-size="10" fill="#afaaa0">sand</text>
+</svg>

@@ -12,6 +12,14 @@
   <a href="docs/palette.md"><img src="https://img.shields.io/badge/palette-OKLCH-8aadf4.svg" alt="OKLCH palette"></a>
 </p>
 
+<p align="center">
+  <img src="docs/previews/bambu-yoru.svg" alt="Bambu Yoru preview" width="32%">
+  <img src="docs/previews/bambu-kiri.svg" alt="Bambu Kiri preview" width="32%">
+  <img src="docs/previews/bambu-washi.svg" alt="Bambu Washi preview" width="32%">
+</p>
+
+<p align="center"><a href="docs/showcase.html"><strong>Open the live showcase →</strong></a> (all three flavors, swatches, editor preview)</p>
+
 ## Flavors
 
 | Flavor | Type | Character |
@@ -34,10 +42,22 @@ contrast targets, so a theme looks like *Bambu* in every tool.
 | `lsd/` | lsd (LSDeluxe) `colors.yaml` |
 | `yazi/` | yazi file manager flavors |
 | `lualine/` | lualine.nvim themes |
+| `alacritty/` | Alacritty TOML colors |
+| `foot/` | foot terminal colors |
+| `ghostty/` | Ghostty color lines |
+| `wezterm/` | WezTerm Lua color table |
+| `tmux/` | tmux status / borders / messages |
+| `fish/` | fish shell theme |
+| `fzf/` | fzf `FZF_DEFAULT_OPTS` colors |
+| `delta/` | git-delta gitconfig |
+| `eza/` | eza (LSDeluxe) `EZA_COLORS` |
+| `starship/` | starship palette |
 | `palette/bambu.json` | Source of truth: hex, RGB, OKLCH, contrast |
 | `docs/palette.md` | Generated palette reference |
 | `scripts/` | `generate.py` (build extras) and `validate.py` (OKLCH/contrast checks) |
 | `tests/` | Palette unit tests |
+| `docs/previews/` | Generated SVG previews (used above) |
+| `docs/showcase.html` | Stand-alone live showcase page |
 
 ## Installation
 
@@ -135,6 +155,41 @@ cp lualine/bambu-*.lua ~/.config/nvim/lua/lualine/themes/
 
 ```lua
 require("lualine").setup({ options = { theme = "bambu-yoru" } })
+```
+
+### alacritty / foot / ghostty / wezterm
+
+| Tool | File | Where |
+|---|---|---|
+| Alacritty | `alacritty/bambu-yoru.toml` | `~/.config/alacritty/themes/bambu-yoru.toml` → `general.import` |
+| foot | `foot/bambu-yoru.ini` | include from `~/.config/foot/foot.ini` (`include=` line) |
+| Ghostty | `ghostty/bambu-yoru` | `~/.config/ghostty/config` (copy lines) |
+| WezTerm | `wezterm/bambu-yoru.lua` | `color_schemes` entry or `config.colors = require(...)` |
+
+### tmux / fish / fzf
+
+```sh
+# tmux — source the file for your flavor
+echo 'source-file ~/dev/bambu-themes/tmux/bambu-yoru.conf' >> ~/.tmux.conf
+
+# fish
+cp fish/bambu-yoru.theme ~/.config/fish/themes/
+
+# fzf — source in your shell rc
+echo 'source ~/dev/bambu-themes/fzf/bambu-yoru.sh' >> ~/.bashrc
+```
+
+### delta / eza / starship
+
+```sh
+# git-delta
+git config --include ~/.config/git/bambu-yoru.gitconfig
+
+# eza — source the env file in your shell rc
+echo 'source ~/dev/bambu-themes/eza/bambu-yoru.sh' >> ~/.bashrc
+
+# starship — append the palette definition and set palette = "bambu_yoru"
+cat starship/bambu-yoru.toml >> ~/.config/starship.toml
 ```
 
 ## Palette design

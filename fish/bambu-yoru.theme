@@ -1,0 +1,32 @@
+# Bambu Yoru for fish shell
+# Copy to ~/.config/fish/themes/bambu-yoru.theme
+
+fish_color_normal #ddd7ca
+fish_color_command #a190d7
+fish_color_keyword #a190d7
+fish_color_quote #82b777
+fish_color_redirection #5cb2c0
+fish_color_end #cba478
+fish_color_error #e57972
+fish_color_param #5cb2c0
+fish_color_comment #646a70
+fish_color_selection --background=#191f25
+fish_color_operator #5bb7a0
+fish_color_escape #d292bc
+fish_color_autosuggestion #54595e
+fish_color_cwd #74a0d7
+fish_color_user #82b777
+fish_color_host #74a0d7
+fish_color_host_remote #d2a450
+fish_color_cancel #e57972
+fish_color_search_match --background=#191f25
+fish_color_valid_path --underline
+fish_color_history_current --bold
+fish_pager_color_progress #54595e
+fish_pager_color_background #080d11
+fish_pager_color_prefix #d2a450
+fish_pager_color_completion #ddd7ca
+fish_pager_color_description #908c83
+fish_pager_color_selected_background --background=#191f25
+fish_pager_color_selected_prefix #d2a450
+fish_pager_color_selected_completion #ddd7ca

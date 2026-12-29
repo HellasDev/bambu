@@ -1,0 +1,21 @@
+# Bambu Yoru for delta (git-delta)
+# git config --include ~/.config/git/bambu-yoru.gitconfig
+[delta "bambu-yoru"]
+    features = line-numbers decorations
+    syntax-theme = none
+    plus-style = "#82b777" "#11151b"
+    minus-style = "#e57972" "#11151b"
+    plus-emph-style = "#080d11" "#82b777"
+    minus-emph-style = "#080d11" "#e57972"
+    file-style = "#74a0d7" bold
+    file-decoration-style = "#74a0d7" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#5bb7a0" box ul
+    commit-style = raw
+    commit-decoration-style = "#d2a450" box ul
+    commit-file-style = "#74a0d7"
+    line-numbers-left-style = "#54595e"
+    line-numbers-right-style = "#54595e"
+    line-numbers-plus-style = "#82b777"
+    line-numbers-minus-style = "#e57972"
+    line-numbers-zero-style = "#54595e"

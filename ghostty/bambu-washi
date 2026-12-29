@@ -1,0 +1,23 @@
+# Bambu Washi for Ghostty
+background = #caae88
+foreground = #17232f
+cursor-color = #17232f
+cursor-text = #caae88
+selection-background = #dcc7ab
+selection-foreground = #17232f
+palette = 0=#17232f
+palette = 1=#8d131b
+palette = 2=#135600
+palette = 3=#724000
+palette = 4=#134b8b
+palette = 5=#6c2b7a
+palette = 6=#005062
+palette = 7=#caae88
+palette = 8=#7c8289
+palette = 9=#852800
+palette = 10=#005827
+palette = 11=#6f4100
+palette = 12=#005062
+palette = 13=#742c60
+palette = 14=#00553f
+palette = 15=#37414b
