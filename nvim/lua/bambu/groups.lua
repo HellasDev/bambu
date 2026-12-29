@@ -193,6 +193,50 @@ function M.get(c)
         LazySpecial = { fg = c.kintsugi },
         LazyProgressDone = { fg = c.kintsugi, bold = true },
         LazyProgressTodo = { fg = c.overlay1 },
+
+        -- ── bufferline ───────────────────────────────────────────
+        BufferLineFill = { fg = c.overlay1, bg = c.surface0 },
+        BufferLineBackground = { fg = c.subtext0, bg = c.surface0 },
+        BufferLineBufferSelected = { fg = c.text, bg = c.surface1, bold = true },
+        BufferLineBufferVisible = { fg = c.subtext1, bg = c.surface0 },
+        BufferLineSeparator = { fg = c.surface2, bg = c.surface0 },
+        BufferLineSeparatorSelected = { fg = c.surface2, bg = c.surface1 },
+        BufferLineSeparatorVisible = { fg = c.surface2, bg = c.surface0 },
+        BufferLineCloseButton = { fg = c.overlay1, bg = c.surface0 },
+        BufferLineCloseButtonSelected = { fg = c.vermilion, bg = c.surface1 },
+        BufferLineCloseButtonVisible = { fg = c.overlay1, bg = c.surface0 },
+        BufferLineModified = { fg = c.kintsugi, bg = c.surface0 },
+        BufferLineModifiedSelected = { fg = c.kintsugi, bg = c.surface1 },
+        BufferLineModifiedVisible = { fg = c.kintsugi, bg = c.surface0 },
+        BufferLineIndicatorSelected = { fg = c.ai_indigo, bg = c.surface1 },
+        BufferLineTabClose = { fg = c.vermilion, bg = c.surface0 },
+        BufferLineTab = { fg = c.subtext0, bg = c.surface0 },
+        BufferLineTabSelected = { fg = c.text, bg = c.surface1 },
+
+        -- ── which-key ────────────────────────────────────────────
+        WhichKey = { fg = c.ai_indigo },
+        WhichKeyGroup = { fg = c.fujii },
+        WhichKeyDesc = { fg = c.text },
+        WhichKeySeparator = { fg = c.overlay1 },
+        WhichKeyFloat = { bg = c.surface0 },
+        WhichKeyNormal = { fg = c.text, bg = c.surface0 },
+        WhichKeyBorder = { fg = c.ai_indigo, bg = c.surface0 },
+        WhichKeyValue = { fg = c.subtext0 },
+
+        -- ── indent-blankline / mini.indentscope ──────────────────
+        IblIndent = { fg = c.surface2 },
+        IblScope = { fg = c.ai_indigo },
+        IndentBlanklineChar = { fg = c.surface2 },
+        IndentBlanklineContextChar = { fg = c.ai_indigo },
+        MiniIndentscopeSymbol = { fg = c.surface2 },
+
+        -- ── trouble ──────────────────────────────────────────────
+        TroubleNormal = { fg = c.text, bg = c.surface0 },
+        TroubleText = { fg = c.text },
+        TroubleCount = { fg = c.kintsugi, bold = true },
+        TroubleIndent = { fg = c.surface2 },
+        TroubleFile = { fg = c.ai_indigo, bold = true },
+        TroubleFoldIcon = { fg = c.kintsugi },
     }
 end
 
