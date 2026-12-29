@@ -18,7 +18,7 @@
   <img src="docs/previews/bambu-washi.svg" alt="Bambu Washi preview" width="32%">
 </p>
 
-<p align="center"><a href="docs/showcase.html"><strong>Open the live showcase →</strong></a> (all three flavors, swatches, editor preview)</p>
+<p align="center"><a href="https://hellasdev.github.io/bambu-themes/"><strong>Live showcase →</strong></a> · <a href="docs/palette.md">Palette reference</a></p>
 
 ## Flavors
 

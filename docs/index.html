@@ -1,0 +1,1292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bambu — Live Theme Showcase</title>
+    <style>
+      :root {
+        --font-sans:
+          "Inter", "SF Pro Text", system-ui, -apple-system, sans-serif;
+        --font-mono:
+          "JetBrains Mono", "Fira Code", "SF Mono", ui-monospace, monospace;
+        --radius: 8px;
+        --radius-sm: 4px;
+        --shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      /* ========== BAMBU YORU (default) ========== */
+      [data-flavor="yoru"] {
+        --crust: #020406;
+        --mantle: #04070a;
+        --base: #080d11;
+        --surface0: #11151b;
+        --surface1: #191f25;
+        --surface2: #232a30;
+        --text: #ddd7ca;
+        --subtext1: #afaaa0;
+        --subtext0: #908c83;
+        --overlay2: #646a70;
+        --overlay1: #54595e;
+        --overlay0: #35383c;
+        --vermilion: #e57972;
+        --persimmon: #e18a58;
+        --kintsugi: #d2a450;
+        --bamboo: #82b777;
+        --moss: #6aaf83;
+        --jade: #5bb7a0;
+        --mizu: #5cb2c0;
+        --ai_indigo: #74a0d7;
+        --fujii: #a190d7;
+        --sakura: #d292bc;
+        --ume: #bc85c9;
+        --sand: #cba478;
+        --ok-crust: "0.105 0.010 250";
+        --ok-mantle: "0.125 0.011 250";
+        --ok-base: "0.155 0.012 250";
+        --ok-surface0: "0.195 0.013 250";
+        --ok-surface1: "0.235 0.014 250";
+        --ok-surface2: "0.280 0.015 250";
+        --ok-text: "0.880 0.018 85";
+        --ok-subtext1: "0.740 0.016 85";
+        --ok-subtext0: "0.640 0.014 85";
+        --ok-overlay2: "0.520 0.012 250";
+        --ok-overlay1: "0.460 0.010 250";
+        --ok-overlay0: "0.340 0.008 250";
+        --ok-vermilion: "0.695 0.135 25";
+        --ok-persimmon: "0.715 0.125 50";
+        --ok-kintsugi: "0.745 0.115 80";
+        --ok-bamboo: "0.725 0.105 140";
+        --ok-moss: "0.695 0.095 155";
+        --ok-jade: "0.715 0.095 175";
+        --ok-mizu: "0.715 0.085 210";
+        --ok-ai_indigo: "0.695 0.095 255";
+        --ok-fujii: "0.695 0.105 295";
+        --ok-sakura: "0.735 0.095 340";
+        --ok-ume: "0.695 0.115 320";
+        --ok-sand: "0.745 0.075 70";
+        --cr-crust: "1.05:1";
+        --cr-mantle: "1.03:1";
+        --cr-base: "1.00:1";
+        --cr-surface0: "1.07:1";
+        --cr-surface1: "1.17:1";
+        --cr-surface2: "1.34:1";
+        --cr-text: "13.61:1";
+        --cr-subtext1: "8.44:1";
+        --cr-subtext0: "5.82:1";
+        --cr-overlay2: "3.57:1";
+        --cr-overlay1: "2.76:1";
+        --cr-overlay0: "1.66:1";
+        --cr-vermilion: "6.79:1";
+        --cr-persimmon: "7.41:1";
+        --cr-kintsugi: "8.52:1";
+        --cr-bamboo: "8.35:1";
+        --cr-moss: "7.50:1";
+        --cr-jade: "8.11:1";
+        --cr-mizu: "7.98:1";
+        --cr-ai_indigo: "7.20:1";
+        --cr-fujii: "6.96:1";
+        --cr-sakura: "7.97:1";
+        --cr-ume: "6.82:1";
+        --cr-sand: "8.48:1";
+      }
+
+      /* ========== BAMBU KIRI ========== */
+      [data-flavor="kiri"] {
+        --crust: #070a0e;
+        --mantle: #0c1014;
+        --base: #13181d;
+        --surface0: #1c2127;
+        --surface1: #252b31;
+        --surface2: #30363d;
+        --text: #d9d4c9;
+        --subtext1: #aca79e;
+        --subtext0: #8c8981;
+        --overlay2: #676c72;
+        --overlay1: #575b60;
+        --overlay0: #3a3d41;
+        --vermilion: #dd766f;
+        --persimmon: #da8757;
+        --kintsugi: #cca051;
+        --bamboo: #80b175;
+        --moss: #69a980;
+        --jade: #5bb19b;
+        --mizu: #5dacba;
+        --ai_indigo: #729bcf;
+        --fujii: #9d8cd0;
+        --sakura: #cb8eb6;
+        --ume: #b681c2;
+        --sand: #c5a077;
+        --ok-crust: "0.145 0.010 250";
+        --ok-mantle: "0.170 0.011 250";
+        --ok-base: "0.205 0.012 250";
+        --ok-surface0: "0.245 0.013 250";
+        --ok-surface1: "0.285 0.014 250";
+        --ok-surface2: "0.330 0.015 250";
+        --ok-text: "0.870 0.016 85";
+        --ok-subtext1: "0.730 0.014 85";
+        --ok-subtext0: "0.630 0.012 85";
+        --ok-overlay2: "0.530 0.011 250";
+        --ok-overlay1: "0.470 0.010 250";
+        --ok-overlay0: "0.360 0.008 250";
+        --ok-vermilion: "0.680 0.130 25";
+        --ok-persimmon: "0.700 0.120 50";
+        --ok-kintsugi: "0.730 0.110 80";
+        --ok-bamboo: "0.710 0.100 140";
+        --ok-moss: "0.680 0.090 155";
+        --ok-jade: "0.700 0.090 175";
+        --ok-mizu: "0.700 0.080 210";
+        --ok-ai_indigo: "0.680 0.090 255";
+        --ok-fujii: "0.680 0.100 295";
+        --ok-sakura: "0.720 0.090 340";
+        --ok-ume: "0.680 0.110 320";
+        --ok-sand: "0.730 0.070 70";
+        --cr-crust: "1.11:1";
+        --cr-mantle: "1.07:1";
+        --cr-base: "1.00:1";
+        --cr-surface0: "1.10:1";
+        --cr-surface1: "1.25:1";
+        --cr-surface2: "1.46:1";
+        --cr-text: "12.08:1";
+        --cr-subtext1: "7.46:1";
+        --cr-subtext0: "5.11:1";
+        --cr-overlay2: "3.37:1";
+        --cr-overlay1: "2.61:1";
+        --cr-overlay0: "1.64:1";
+        --cr-vermilion: "5.86:1";
+        --cr-persimmon: "6.45:1";
+        --cr-kintsugi: "7.41:1";
+        --cr-bamboo: "7.20:1";
+        --cr-moss: "6.45:1";
+        --cr-jade: "6.98:1";
+        --cr-mizu: "6.87:1";
+        --cr-ai_indigo: "6.21:1";
+        --cr-fujii: "6.03:1";
+        --cr-sakura: "6.87:1";
+        --cr-ume: "5.87:1";
+        --cr-sand: "7.37:1";
+      }
+
+      /* ========== BAMBU WASHI ========== */
+      [data-flavor="washi"] {
+        --crust: #ab9476;
+        --mantle: #b9a07e;
+        --base: #caae88;
+        --surface0: #d3bb9c;
+        --surface1: #dcc7ab;
+        --surface2: #e6d3b9;
+        --text: #17232f;
+        --subtext1: #37414b;
+        --subtext0: #535c65;
+        --overlay2: #5d646c;
+        --overlay1: #7c8289;
+        --overlay0: #a49a8d;
+        --vermilion: #8d131b;
+        --persimmon: #852800;
+        --kintsugi: #724000;
+        --bamboo: #135600;
+        --moss: #005827;
+        --jade: #00553f;
+        --mizu: #005062;
+        --ai_indigo: #134b8b;
+        --fujii: #53388a;
+        --sakura: #742c60;
+        --ume: #6c2b7a;
+        --sand: #6f4100;
+        --ok-crust: "0.680 0.050 75";
+        --ok-mantle: "0.720 0.055 75";
+        --ok-base: "0.765 0.060 75";
+        --ok-surface0: "0.805 0.050 75";
+        --ok-surface1: "0.840 0.045 75";
+        --ok-surface2: "0.875 0.040 75";
+        --ok-text: "0.250 0.028 250";
+        --ok-subtext1: "0.370 0.022 250";
+        --ok-subtext0: "0.470 0.018 250";
+        --ok-overlay2: "0.500 0.016 250";
+        --ok-overlay1: "0.605 0.012 250";
+        --ok-overlay0: "0.690 0.022 75";
+        --ok-vermilion: "0.415 0.155 25";
+        --ok-persimmon: "0.415 0.145 50";
+        --ok-kintsugi: "0.420 0.135 80";
+        --ok-bamboo: "0.395 0.130 140";
+        --ok-moss: "0.395 0.120 155";
+        --ok-jade: "0.380 0.120 175";
+        --ok-mizu: "0.380 0.110 210";
+        --ok-ai_indigo: "0.415 0.120 255";
+        --ok-fujii: "0.415 0.130 295";
+        --ok-sakura: "0.415 0.120 340";
+        --ok-ume: "0.415 0.140 320";
+        --ok-sand: "0.420 0.100 70";
+        --cr-crust: "1.37:1";
+        --cr-mantle: "1.18:1";
+        --cr-base: "1.00:1";
+        --cr-surface0: "1.14:1";
+        --cr-surface1: "1.29:1";
+        --cr-surface2: "1.45:1";
+        --cr-text: "7.53:1";
+        --cr-subtext1: "4.91:1";
+        --cr-subtext0: "3.21:1";
+        --cr-overlay2: "2.83:1";
+        --cr-overlay1: "1.83:1";
+        --cr-overlay0: "1.31:1";
+        --cr-vermilion: "4.43:1";
+        --cr-persimmon: "4.31:1";
+        --cr-kintsugi: "4.05:1";
+        --cr-bamboo: "4.21:1";
+        --cr-moss: "4.09:1";
+        --cr-jade: "4.18:1";
+        --cr-mizu: "4.27:1";
+        --cr-ai_indigo: "4.12:1";
+        --cr-fujii: "4.31:1";
+        --cr-sakura: "4.37:1";
+        --cr-ume: "4.38:1";
+        --cr-sand: "4.08:1";
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: var(--font-sans);
+        background: var(--base);
+        color: var(--text);
+        line-height: 1.5;
+        min-height: 100vh;
+        transition:
+          background 0.25s ease,
+          color 0.25s ease;
+      }
+
+      /* Top bar */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--mantle);
+        border-bottom: 1px solid var(--surface1);
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        font-weight: 600;
+        font-size: 1.1rem;
+        letter-spacing: -0.02em;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .brand span {
+        color: var(--bamboo);
+      }
+      .flavor-tabs {
+        display: flex;
+        gap: 4px;
+        background: var(--surface0);
+        padding: 4px;
+        border-radius: var(--radius);
+      }
+      .flavor-tabs button {
+        background: transparent;
+        border: none;
+        color: var(--subtext0);
+        padding: 6px 14px;
+        border-radius: var(--radius-sm);
+        font-size: 0.85rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .flavor-tabs button:hover {
+        color: var(--text);
+      }
+      .flavor-tabs button.active {
+        background: var(--surface2);
+        color: var(--text);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Layout */
+      .container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 32px 24px 64px;
+      }
+      section {
+        margin-bottom: 48px;
+      }
+      h2 {
+        font-size: 1.15rem;
+        font-weight: 600;
+        margin-bottom: 16px;
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      h2::before {
+        content: "";
+        width: 4px;
+        height: 1.1em;
+        background: var(--bamboo);
+        border-radius: 2px;
+      }
+      .subtitle {
+        color: var(--subtext0);
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+      }
+
+      /* Swatch grid */
+      .swatch-group {
+        margin-bottom: 28px;
+      }
+      .swatch-group h3 {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--overlay2);
+        margin-bottom: 12px;
+      }
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 10px;
+      }
+      .swatch {
+        background: var(--surface0);
+        border: 1px solid var(--surface1);
+        border-radius: var(--radius);
+        overflow: hidden;
+        cursor: pointer;
+        transition:
+          transform 0.12s ease,
+          border-color 0.12s ease;
+      }
+      .swatch:hover {
+        transform: translateY(-2px);
+        border-color: var(--surface2);
+      }
+      .swatch .chip {
+        height: 48px;
+        width: 100%;
+      }
+      .swatch .meta {
+        padding: 10px 12px;
+      }
+      .swatch .name {
+        font-weight: 600;
+        font-size: 0.85rem;
+        margin-bottom: 2px;
+      }
+      .swatch .hex {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        color: var(--subtext1);
+      }
+      .swatch .oklch,
+      .swatch .contrast {
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        color: var(--overlay2);
+        margin-top: 2px;
+      }
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%) translateY(80px);
+        background: var(--surface2);
+        color: var(--text);
+        padding: 10px 20px;
+        border-radius: var(--radius);
+        font-size: 0.85rem;
+        opacity: 0;
+        transition: all 0.25s ease;
+        z-index: 200;
+        pointer-events: none;
+        border: 1px solid var(--surface1);
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+
+      /* Editor + Terminal grid */
+      .previews {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      @media (max-width: 960px) {
+        .previews {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .window {
+        background: var(--base);
+        border: 1px solid var(--surface1);
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+      .window-titlebar {
+        background: var(--mantle);
+        padding: 8px 14px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border-bottom: 1px solid var(--surface1);
+        font-size: 0.8rem;
+        color: var(--subtext0);
+      }
+      .dots {
+        display: flex;
+        gap: 6px;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+      }
+      .dot.r {
+        background: var(--vermilion);
+      }
+      .dot.y {
+        background: var(--kintsugi);
+      }
+      .dot.g {
+        background: var(--bamboo);
+      }
+
+      /* Code editor */
+      .editor-tabs {
+        display: flex;
+        background: var(--mantle);
+        border-bottom: 1px solid var(--surface1);
+        padding: 0 8px;
+      }
+      .editor-tabs button {
+        background: transparent;
+        border: none;
+        color: var(--subtext0);
+        padding: 8px 14px;
+        font-size: 0.8rem;
+        cursor: pointer;
+        border-bottom: 2px solid transparent;
+      }
+      .editor-tabs button.active {
+        color: var(--text);
+        border-bottom-color: var(--ai_indigo);
+      }
+      .editor-body {
+        display: flex;
+        font-family: var(--font-mono);
+        font-size: 13px;
+        line-height: 1.55;
+        min-height: 340px;
+      }
+      .gutter {
+        background: var(--mantle);
+        color: var(--overlay1);
+        text-align: right;
+        padding: 12px 8px 12px 12px;
+        user-select: none;
+        border-right: 1px solid var(--surface0);
+        min-width: 42px;
+      }
+      .gutter .git {
+        display: inline-block;
+        width: 10px;
+        text-align: center;
+        margin-right: 4px;
+      }
+      .gutter .add {
+        color: var(--bamboo);
+      }
+      .gutter .del {
+        color: var(--vermilion);
+      }
+      .code-area {
+        flex: 1;
+        padding: 12px 16px;
+        overflow-x: auto;
+        position: relative;
+      }
+      .code-line {
+        white-space: pre;
+      }
+      .code-line.active {
+        background: var(--surface0);
+        margin: 0 -16px;
+        padding: 0 16px;
+      }
+      .code-line.sel {
+        background: color-mix(in srgb, var(--ai_indigo) 18%, transparent);
+      }
+      /* Syntax */
+      .kw {
+        color: var(--fujii);
+      }
+      .fn {
+        color: var(--ai_indigo);
+      }
+      .str {
+        color: var(--bamboo);
+      }
+      .ty {
+        color: var(--kintsugi);
+      }
+      .num {
+        color: var(--persimmon);
+      }
+      .cm {
+        color: var(--overlay2);
+        font-style: italic;
+      }
+      .op {
+        color: var(--jade);
+      }
+      .prop {
+        color: var(--mizu);
+      }
+      .const {
+        color: var(--persimmon);
+      }
+      .macro {
+        color: var(--sakura);
+      }
+      .punct {
+        color: var(--sand);
+      }
+      .err {
+        color: var(--vermilion);
+      }
+      .statusline {
+        background: var(--surface0);
+        border-top: 1px solid var(--surface1);
+        padding: 4px 12px;
+        font-size: 0.75rem;
+        display: flex;
+        justify-content: space-between;
+        color: var(--subtext0);
+      }
+      .statusline .mode {
+        color: var(--ai_indigo);
+        font-weight: 600;
+      }
+      .completion {
+        position: absolute;
+        top: 120px;
+        left: 180px;
+        background: var(--surface1);
+        border: 1px solid var(--surface2);
+        border-radius: var(--radius-sm);
+        min-width: 200px;
+        box-shadow: var(--shadow);
+        font-size: 0.8rem;
+        z-index: 10;
+      }
+      .completion .item {
+        padding: 4px 10px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .completion .item.sel {
+        background: var(--ai_indigo);
+        color: var(--base);
+      }
+      .completion .kind {
+        color: var(--overlay2);
+        font-size: 0.7rem;
+      }
+
+      /* Terminal */
+      .term-body {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        padding: 14px 16px;
+        min-height: 340px;
+        line-height: 1.5;
+      }
+      .prompt {
+        color: var(--bamboo);
+      }
+      .prompt .user {
+        color: var(--ai_indigo);
+      }
+      .prompt .path {
+        color: var(--kintsugi);
+      }
+      .ansi-grid {
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        gap: 4px;
+        margin: 12px 0;
+      }
+      .ansi-swatch {
+        height: 28px;
+        border-radius: 3px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+        color: var(--text);
+      }
+      .diff-add {
+        color: var(--bamboo);
+      }
+      .diff-del {
+        color: var(--vermilion);
+      }
+      .log-warn {
+        color: var(--persimmon);
+      }
+      .log-err {
+        color: var(--vermilion);
+      }
+      .log-info {
+        color: var(--mizu);
+      }
+
+      /* UI Components */
+      .ui-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      @media (max-width: 720px) {
+        .ui-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .ui-card {
+        background: var(--surface0);
+        border: 1px solid var(--surface1);
+        border-radius: var(--radius);
+        padding: 20px;
+      }
+      .ui-card h3 {
+        font-size: 0.9rem;
+        margin-bottom: 14px;
+        color: var(--subtext1);
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      button.btn {
+        border: none;
+        padding: 8px 16px;
+        border-radius: var(--radius-sm);
+        font-size: 0.85rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: opacity 0.15s;
+      }
+      button.btn:hover {
+        opacity: 0.9;
+      }
+      .btn-primary {
+        background: var(--ai_indigo);
+        color: var(--base);
+      }
+      .btn-success {
+        background: var(--bamboo);
+        color: var(--base);
+      }
+      .btn-warning {
+        background: var(--persimmon);
+        color: var(--base);
+      }
+      .btn-danger {
+        background: var(--vermilion);
+        color: var(--base);
+      }
+      .btn-ghost {
+        background: transparent;
+        border: 1px solid var(--surface2);
+        color: var(--text);
+      }
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .badge {
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 500;
+      }
+      .badge-info {
+        background: color-mix(in srgb, var(--mizu) 22%, transparent);
+        color: var(--mizu);
+      }
+      .badge-success {
+        background: color-mix(in srgb, var(--bamboo) 22%, transparent);
+        color: var(--bamboo);
+      }
+      .badge-warn {
+        background: color-mix(in srgb, var(--persimmon) 22%, transparent);
+        color: var(--persimmon);
+      }
+      .badge-error {
+        background: color-mix(in srgb, var(--vermilion) 22%, transparent);
+        color: var(--vermilion);
+      }
+      .alert {
+        padding: 10px 14px;
+        border-radius: var(--radius-sm);
+        font-size: 0.85rem;
+        margin-bottom: 8px;
+        border-left: 3px solid;
+      }
+      .alert-info {
+        background: color-mix(in srgb, var(--mizu) 12%, transparent);
+        border-color: var(--mizu);
+      }
+      .alert-success {
+        background: color-mix(in srgb, var(--bamboo) 12%, transparent);
+        border-color: var(--bamboo);
+      }
+      .alert-warn {
+        background: color-mix(in srgb, var(--persimmon) 12%, transparent);
+        border-color: var(--persimmon);
+      }
+      .alert-error {
+        background: color-mix(in srgb, var(--vermilion) 12%, transparent);
+        border-color: var(--vermilion);
+      }
+      input,
+      select {
+        background: var(--base);
+        border: 1px solid var(--surface2);
+        color: var(--text);
+        padding: 8px 12px;
+        border-radius: var(--radius-sm);
+        font-size: 0.85rem;
+        width: 100%;
+        outline: none;
+      }
+      input:focus {
+        border-color: var(--ai_indigo);
+      }
+      label {
+        font-size: 0.8rem;
+        color: var(--subtext0);
+        display: block;
+        margin-bottom: 4px;
+      }
+      .pair-check {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-top: 12px;
+      }
+      .pair {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.85rem;
+      }
+      .pair .box {
+        width: 28px;
+        height: 28px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body data-flavor="yoru">
+    <div class="topbar">
+      <div class="brand">🎋 <span>Bambu</span> Theme</div>
+      <div class="flavor-tabs">
+        <button class="active" data-f="yoru">Yoru</button>
+        <button data-f="kiri">Kiri</button>
+        <button data-f="washi">Washi</button>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- 1. Color Swatches -->
+      <section>
+        <h2>Color Tokens</h2>
+        <p class="subtitle">
+          Click any swatch to copy its Hex value. All values are perceptually
+          balanced in OKLCH.
+        </p>
+
+        <div class="swatch-group">
+          <h3>Surfaces</h3>
+          <div class="swatches" id="surfaces"></div>
+        </div>
+        <div class="swatch-group">
+          <h3>Foregrounds &amp; Neutrals</h3>
+          <div class="swatches" id="foregrounds"></div>
+        </div>
+        <div class="swatch-group">
+          <h3>Semantic Accents</h3>
+          <div class="swatches" id="accents"></div>
+        </div>
+      </section>
+
+      <!-- 2. Editor + Terminal -->
+      <section>
+        <h2>Live Previews</h2>
+        <div class="previews">
+          <!-- Code Editor -->
+          <div class="window">
+            <div class="window-titlebar">
+              <div class="dots">
+                <div class="dot r"></div>
+                <div class="dot y"></div>
+                <div class="dot g"></div>
+              </div>
+              <span>nvim · config.lua</span>
+            </div>
+            <div class="editor-tabs">
+              <button class="active" data-lang="lua">Lua</button>
+              <button data-lang="rust">Rust</button>
+              <button data-lang="bash">Bash</button>
+            </div>
+            <div class="editor-body">
+              <div class="gutter" id="gutter"></div>
+              <div class="code-area" id="code-area">
+                <!-- filled by JS -->
+              </div>
+            </div>
+            <div class="statusline">
+              <span><span class="mode">NORMAL</span> · config.lua</span>
+              <span>utf-8 · lua · 42:18</span>
+            </div>
+          </div>
+
+          <!-- Terminal -->
+          <div class="window">
+            <div class="window-titlebar">
+              <div class="dots">
+                <div class="dot r"></div>
+                <div class="dot y"></div>
+                <div class="dot g"></div>
+              </div>
+              <span>foot · ~/projects/bambu</span>
+            </div>
+            <div class="term-body" id="term">
+              <!-- filled by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. UI Components -->
+      <section>
+        <h2>UI Components &amp; Accessibility</h2>
+        <div class="ui-grid">
+          <div class="ui-card">
+            <h3>Buttons &amp; Badges</h3>
+            <div class="btn-row">
+              <button class="btn btn-primary">Primary</button>
+              <button class="btn btn-success">Success</button>
+              <button class="btn btn-warning">Warning</button>
+              <button class="btn btn-danger">Danger</button>
+              <button class="btn btn-ghost">Ghost</button>
+            </div>
+            <div class="badges">
+              <span class="badge badge-info">info</span>
+              <span class="badge badge-success">success</span>
+              <span class="badge badge-warn">warning</span>
+              <span class="badge badge-error">error</span>
+            </div>
+            <label>Input field</label>
+            <input
+              type="text"
+              placeholder="Type something…"
+              value="bambu-theme"
+            />
+          </div>
+          <div class="ui-card">
+            <h3>Alerts &amp; Red/Green Pair</h3>
+            <div class="alert alert-info">
+              Informational message using mizu.
+            </div>
+            <div class="alert alert-success">
+              Success — bamboo / moss are distinguishable.
+            </div>
+            <div class="alert alert-warn">Warning using persimmon.</div>
+            <div class="alert alert-error">Error using vermilion.</div>
+            <div class="pair-check">
+              <div class="pair">
+                <div class="box" style="background: var(--vermilion)"></div>
+                <span>vermilion</span>
+              </div>
+              <div class="pair">
+                <div class="box" style="background: var(--bamboo)"></div>
+                <span>bamboo</span>
+              </div>
+              <div class="pair">
+                <div class="box" style="background: var(--moss)"></div>
+                <span>moss</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast">Copied!</div>
+
+    <script>
+      const TOKENS = {
+        surfaces: [
+          { id: "crust", role: "Deepest" },
+          { id: "mantle", role: "Sidebars" },
+          { id: "base", role: "Editor bg" },
+          { id: "surface0", role: "Active line" },
+          { id: "surface1", role: "Selection" },
+          { id: "surface2", role: "Hover" },
+        ],
+        foregrounds: [
+          { id: "text", role: "Primary" },
+          { id: "subtext1", role: "Secondary" },
+          { id: "subtext0", role: "Tertiary" },
+          { id: "overlay2", role: "Comments" },
+          { id: "overlay1", role: "Line numbers" },
+          { id: "overlay0", role: "Dividers" },
+        ],
+        accents: [
+          { id: "vermilion", role: "Errors / deletes" },
+          { id: "persimmon", role: "Numbers / warnings" },
+          { id: "kintsugi", role: "Types / highlights" },
+          { id: "bamboo", role: "Strings / success" },
+          { id: "moss", role: "Git staged" },
+          { id: "jade", role: "Operators" },
+          { id: "mizu", role: "Info / params" },
+          { id: "ai_indigo", role: "Functions" },
+          { id: "fujii", role: "Keywords" },
+          { id: "sakura", role: "Macros / tags" },
+          { id: "ume", role: "UI magenta" },
+          { id: "sand", role: "Punctuation" },
+        ],
+      };
+
+      function getCssVar(name) {
+        return getComputedStyle(document.body).getPropertyValue(name).trim();
+      }
+
+      function renderSwatches() {
+        ["surfaces", "foregrounds", "accents"].forEach((group) => {
+          const el = document.getElementById(group);
+          el.innerHTML = "";
+          TOKENS[group].forEach((t) => {
+            const hex = getCssVar(`--${t.id}`);
+            const oklch = getCssVar(`--ok-${t.id}`);
+            const cr = getCssVar(`--cr-${t.id}`);
+            const card = document.createElement("div");
+            card.className = "swatch";
+            card.innerHTML = `
+        <div class="chip" style="background:${hex}"></div>
+        <div class="meta">
+          <div class="name">${t.id}</div>
+          <div class="hex">${hex}</div>
+          <div class="oklch">oklch(${oklch})</div>
+          <div class="contrast">${cr} vs base</div>
+        </div>`;
+            card.addEventListener("click", () => {
+              navigator.clipboard.writeText(hex).then(() => {
+                const toast = document.getElementById("toast");
+                toast.textContent = `Copied ${hex}`;
+                toast.classList.add("show");
+                setTimeout(() => toast.classList.remove("show"), 1600);
+              });
+            });
+            el.appendChild(card);
+          });
+        });
+      }
+
+      /* ---------- Code samples ---------- */
+      const SAMPLES = {
+        lua: [
+          {
+            git: " ",
+            text: `<span class="cm">-- Bambu Neovim colorscheme snippet</span>`,
+          },
+          {
+            git: "+",
+            text: `<span class="kw">local</span> M <span class="op">=</span> <span class="punct">{}</span>`,
+          },
+          { git: " ", text: `` },
+          {
+            git: " ",
+            text: `<span class="kw">function</span> <span class="fn">M.setup</span><span class="punct">(</span>opts<span class="punct">)</span>`,
+          },
+          {
+            git: " ",
+            text: `  opts <span class="op">=</span> opts <span class="op">or</span> <span class="punct">{}</span>`,
+          },
+          {
+            git: " ",
+            text: `  <span class="kw">local</span> flavor <span class="op">=</span> opts<span class="punct">.</span><span class="prop">flavor</span> <span class="op">or</span> <span class="str">"yoru"</span>`,
+          },
+          {
+            git: " ",
+            text: `  <span class="kw">local</span> palette <span class="op">=</span> <span class="fn">require</span><span class="punct">(</span><span class="str">"bambu.palette"</span><span class="punct">).</span><span class="fn">get</span><span class="punct">(</span>flavor<span class="punct">)</span>`,
+          },
+          { git: " ", text: `` },
+          {
+            git: "+",
+            text: `  <span class="fn">vim.api.nvim_set_hl</span><span class="punct">(</span><span class="num">0</span><span class="punct">,</span> <span class="str">"Normal"</span><span class="punct">,</span> <span class="punct">{</span>`,
+          },
+          {
+            git: "+",
+            text: `    <span class="prop">fg</span> <span class="op">=</span> palette<span class="punct">.</span>text<span class="punct">,</span>`,
+          },
+          {
+            git: "+",
+            text: `    <span class="prop">bg</span> <span class="op">=</span> palette<span class="punct">.</span>base`,
+          },
+          { git: "+", text: `  <span class="punct">})</span>` },
+          {
+            git: " ",
+            text: `  <span class="cm">-- keywords, functions, strings…</span>`,
+          },
+          {
+            git: " ",
+            text: `  <span class="fn">vim.api.nvim_set_hl</span><span class="punct">(</span><span class="num">0</span><span class="punct">,</span> <span class="str">"@keyword"</span><span class="punct">,</span> <span class="punct">{</span> <span class="prop">fg</span> <span class="op">=</span> palette<span class="punct">.</span>fujii <span class="punct">})</span>`,
+          },
+          {
+            git: " ",
+            text: `  <span class="fn">vim.api.nvim_set_hl</span><span class="punct">(</span><span class="num">0</span><span class="punct">,</span> <span class="str">"@function"</span><span class="punct">,</span> <span class="punct">{</span> <span class="prop">fg</span> <span class="op">=</span> palette<span class="punct">.</span>ai_indigo <span class="punct">})</span>`,
+          },
+          {
+            git: " ",
+            text: `  <span class="fn">vim.api.nvim_set_hl</span><span class="punct">(</span><span class="num">0</span><span class="punct">,</span> <span class="str">"@string"</span><span class="punct">,</span> <span class="punct">{</span> <span class="prop">fg</span> <span class="op">=</span> palette<span class="punct">.</span>bamboo <span class="punct">})</span>`,
+          },
+          { git: " ", text: `<span class="kw">end</span>` },
+          { git: " ", text: `` },
+          { git: " ", text: `<span class="kw">return</span> M` },
+        ],
+        rust: [
+          {
+            git: " ",
+            text: `<span class="cm">// Bambu color conversion utility</span>`,
+          },
+          {
+            git: " ",
+            text: `<span class="kw">use</span> std<span class="punct">::</span>fmt<span class="punct">;</span>`,
+          },
+          { git: " ", text: `` },
+          {
+            git: "+",
+            text: `<span class="kw">struct</span> <span class="ty">Oklch</span> <span class="punct">{</span>`,
+          },
+          {
+            git: "+",
+            text: `    <span class="prop">l</span>: <span class="ty">f64</span><span class="punct">,</span>`,
+          },
+          {
+            git: "+",
+            text: `    <span class="prop">c</span>: <span class="ty">f64</span><span class="punct">,</span>`,
+          },
+          {
+            git: "+",
+            text: `    <span class="prop">h</span>: <span class="ty">f64</span><span class="punct">,</span>`,
+          },
+          { git: "+", text: `<span class="punct">}</span>` },
+          { git: " ", text: `` },
+          {
+            git: " ",
+            text: `<span class="kw">impl</span> <span class="ty">Oklch</span> <span class="punct">{</span>`,
+          },
+          {
+            git: " ",
+            text: `    <span class="kw">fn</span> <span class="fn">to_hex</span><span class="punct">(&</span><span class="kw">self</span><span class="punct">)</span> <span class="op">-></span> <span class="ty">String</span> <span class="punct">{</span>`,
+          },
+          {
+            git: " ",
+            text: `        <span class="cm">// … conversion logic …</span>`,
+          },
+          {
+            git: " ",
+            text: `        <span class="kw">format!</span><span class="punct">(</span><span class="str">"#{:02x}{:02x}{:02x}"</span><span class="punct">,</span> r<span class="punct">,</span> g<span class="punct">,</span> b<span class="punct">)</span>`,
+          },
+          { git: " ", text: `    <span class="punct">}</span>` },
+          { git: " ", text: `<span class="punct">}</span>` },
+          { git: " ", text: `` },
+          {
+            git: "-",
+            text: `<span class="kw">let</span> err <span class="op">=</span> <span class="err">"failed to parse"</span><span class="punct">;</span>  <span class="cm">// intentional error demo</span>`,
+          },
+          {
+            git: " ",
+            text: `<span class="kw">const</span> <span class="const">BAMBOO_HUE</span>: <span class="ty">f64</span> <span class="op">=</span> <span class="num">140.0</span><span class="punct">;</span>`,
+          },
+        ],
+        bash: [
+          { git: " ", text: `<span class="cm">#!/usr/bin/env bash</span>` },
+          {
+            git: " ",
+            text: `<span class="cm"># Apply Bambu theme to terminal</span>`,
+          },
+          { git: " ", text: `` },
+          {
+            git: " ",
+            text: `<span class="kw">FLAVOR</span><span class="op">=</span><span class="str">"\${1:-yoru}"</span>`,
+          },
+          {
+            git: " ",
+            text: `<span class="kw">CONFIG</span><span class="op">=</span><span class="str">"\$HOME/.config/bambu/\$FLAVOR.conf"</span>`,
+          },
+          { git: " ", text: `` },
+          {
+            git: "+",
+            text: `<span class="kw">if</span> [[ <span class="op">!</span> <span class="op">-f</span> <span class="str">"\$CONFIG"</span> ]]; <span class="kw">then</span>`,
+          },
+          {
+            git: "+",
+            text: `  <span class="fn">echo</span> <span class="str">"Theme not found"</span> <span class="op">&></span><span class="num">2</span>`,
+          },
+          {
+            git: "+",
+            text: `  <span class="kw">exit</span> <span class="num">1</span>`,
+          },
+          { git: "+", text: `<span class="kw">fi</span>` },
+          { git: " ", text: `` },
+          {
+            git: " ",
+            text: `<span class="fn">source</span> <span class="str">"\$CONFIG"</span>`,
+          },
+          {
+            git: " ",
+            text: `<span class="fn">printf</span> <span class="str">'\\e]4;0;%s\\e\\\\'</span> <span class="str">"\$color0"</span>`,
+          },
+          {
+            git: " ",
+            text: `<span class="fn">ls</span> <span class="op">-la</span> <span class="op">|</span> <span class="fn">grep</span> <span class="str">"bambu"</span>`,
+          },
+        ],
+      };
+
+      function renderCode(lang) {
+        const lines = SAMPLES[lang];
+        const gutter = document.getElementById("gutter");
+        const area = document.getElementById("code-area");
+        gutter.innerHTML = "";
+        area.innerHTML = "";
+
+        lines.forEach((l, i) => {
+          const g = document.createElement("div");
+          const gitClass = l.git === "+" ? "add" : l.git === "-" ? "del" : "";
+          g.innerHTML = `<span class="git ${gitClass}">${l.git}</span>${i + 1}`;
+          gutter.appendChild(g);
+
+          const line = document.createElement("div");
+          line.className =
+            "code-line" +
+            (i === 8 ? " active" : "") +
+            (i >= 9 && i <= 11 ? " sel" : "");
+          line.innerHTML = l.text || " ";
+          area.appendChild(line);
+        });
+
+        // completion popup only for lua
+        if (lang === "lua") {
+          const popup = document.createElement("div");
+          popup.className = "completion";
+          popup.innerHTML = `
+      <div class="item sel"><span>setup</span><span class="kind">Function</span></div>
+      <div class="item"><span>palette</span><span class="kind">Table</span></div>
+      <div class="item"><span>flavor</span><span class="kind">String</span></div>`;
+          area.appendChild(popup);
+        }
+      }
+
+      function renderTerminal() {
+        const term = document.getElementById("term");
+        const colors = [
+          "crust",
+          "vermilion",
+          "bamboo",
+          "kintsugi",
+          "ai_indigo",
+          "ume",
+          "mizu",
+          "text",
+          "overlay1",
+          "persimmon",
+          "moss",
+          "sand",
+          "mizu",
+          "sakura",
+          "jade",
+          "subtext1",
+        ];
+        let ansi = '<div class="ansi-grid">';
+        colors.forEach((c, i) => {
+          ansi += `<div class="ansi-swatch" style="background:var(--${c})">c${i}</div>`;
+        });
+        ansi += "</div>";
+
+        term.innerHTML = `
+<span class="prompt"><span class="user">user</span>@bambu <span class="path">~/projects</span> ❯</span> ls -la
+<span style="color:var(--overlay2)">drwxr-xr-x</span>  <span style="color:var(--ai_indigo)">.</span>
+<span style="color:var(--overlay2)">drwxr-xr-x</span>  <span style="color:var(--ai_indigo)">..</span>
+<span style="color:var(--bamboo)">-rw-r--r--</span>  README.md
+<span style="color:var(--bamboo)">-rwxr-xr-x</span>  apply.sh
+<span style="color:var(--kintsugi)">drwxr-xr-x</span>  src/
+
+<span class="prompt"><span class="user">user</span>@bambu <span class="path">~/projects</span> ❯</span> git status
+<span class="log-info">On branch main</span>
+Changes not staged for commit:
+  <span class="diff-del">modified:   palette.lua</span>
+  <span class="diff-add">new file:   washi.toml</span>
+
+<span class="prompt"><span class="user">user</span>@bambu <span class="path">~/projects</span> ❯</span> git diff
+<span class="diff-del">- local base = "#000000"</span>
+<span class="diff-add">+ local base = "#080d11"</span>
+
+<span class="log-warn">[warn]  contrast check passed (AAA)</span>
+<span class="log-err">[error] missing token: ume (fixed)</span>
+<span class="log-info">[info]  Bambu Yoru loaded successfully</span>
+
+${ansi}
+<span class="prompt"><span class="user">user</span>@bambu <span class="path">~/projects</span> ❯</span> <span style="opacity:0.6">_</span>`;
+      }
+
+      /* ---------- Event wiring ---------- */
+      document.querySelectorAll(".flavor-tabs button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll(".flavor-tabs button")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          document.body.dataset.flavor = btn.dataset.f;
+          renderSwatches();
+          renderTerminal();
+        });
+      });
+
+      document.querySelectorAll(".editor-tabs button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll(".editor-tabs button")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCode(btn.dataset.lang);
+        });
+      });
+
+      renderSwatches();
+      renderCode("lua");
+      renderTerminal();
+    </script>
+  </body>
+</html>
