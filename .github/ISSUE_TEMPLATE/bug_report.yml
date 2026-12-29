@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in a Bambu theme looks wrong or does not load.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please fill in as much as you can.
+  - type: dropdown
+    id: flavor
+    attributes:
+      label: Flavor
+      options: [Yoru, Kiri, Washi]
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target
+      options: [Neovim, kitty, btop, bat, lsd, yazi, lualine, Palette / docs, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version
+      placeholder: "e.g. Neovim 0.13.0, kitty 0.40.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots / logs / config
+      render: shell

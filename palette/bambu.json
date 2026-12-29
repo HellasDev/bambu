@@ -1,0 +1,1149 @@
+{
+  "name": "Bambu",
+  "version": "1.0.0",
+  "description": "A production-grade, perceptually uniform color system inspired by a Japanese bamboo grove at dusk.",
+  "hues": {
+    "neutrals_sumi": 250,
+    "warm_washi": "70-85",
+    "vermilion": 25,
+    "persimmon": 50,
+    "kintsugi": 80,
+    "bamboo": 140,
+    "moss": 155,
+    "jade": 175,
+    "mizu": 210,
+    "ai_indigo": 255,
+    "fujii": 295,
+    "sakura": 340,
+    "ume": 320
+  },
+  "tokens": [
+    {
+      "id": "crust",
+      "role": "Deepest"
+    },
+    {
+      "id": "mantle",
+      "role": "Sidebars / bars"
+    },
+    {
+      "id": "base",
+      "role": "Editor background"
+    },
+    {
+      "id": "surface0",
+      "role": "Active line / cards"
+    },
+    {
+      "id": "surface1",
+      "role": "Selections / borders"
+    },
+    {
+      "id": "surface2",
+      "role": "Hover / elevated"
+    },
+    {
+      "id": "text",
+      "role": "Primary foreground"
+    },
+    {
+      "id": "subtext1",
+      "role": "Secondary text"
+    },
+    {
+      "id": "subtext0",
+      "role": "Tertiary"
+    },
+    {
+      "id": "overlay2",
+      "role": "Comments"
+    },
+    {
+      "id": "overlay1",
+      "role": "Line numbers / UI borders"
+    },
+    {
+      "id": "overlay0",
+      "role": "Subtle dividers"
+    },
+    {
+      "id": "vermilion",
+      "role": "Errors, deletions"
+    },
+    {
+      "id": "persimmon",
+      "role": "Constants, numbers, warnings"
+    },
+    {
+      "id": "kintsugi",
+      "role": "Classes, types, highlights"
+    },
+    {
+      "id": "bamboo",
+      "role": "Strings, additions, success"
+    },
+    {
+      "id": "moss",
+      "role": "Secondary green, git staged"
+    },
+    {
+      "id": "jade",
+      "role": "Escape, regex, operators"
+    },
+    {
+      "id": "mizu",
+      "role": "Info, cyan, parameters"
+    },
+    {
+      "id": "ai_indigo",
+      "role": "Functions, methods, links"
+    },
+    {
+      "id": "fujii",
+      "role": "Keywords, control flow"
+    },
+    {
+      "id": "sakura",
+      "role": "Macros, tags, special"
+    },
+    {
+      "id": "ume",
+      "role": "UI magenta accent"
+    },
+    {
+      "id": "sand",
+      "role": "Markup, brackets"
+    }
+  ],
+  "flavors": {
+    "yoru": {
+      "name": "Yoru",
+      "type": "dark",
+      "description": "Deep night \u2014 near-black indigo surfaces with warm parchment text.",
+      "colors": {
+        "crust": {
+          "hex": "#020406",
+          "rgb": [
+            2,
+            4,
+            6
+          ],
+          "oklch": [
+            0.105,
+            0.01,
+            250
+          ],
+          "contrast": 1.05
+        },
+        "mantle": {
+          "hex": "#04070a",
+          "rgb": [
+            4,
+            7,
+            10
+          ],
+          "oklch": [
+            0.125,
+            0.011,
+            250
+          ],
+          "contrast": 1.03
+        },
+        "base": {
+          "hex": "#080d11",
+          "rgb": [
+            8,
+            13,
+            17
+          ],
+          "oklch": [
+            0.155,
+            0.012,
+            250
+          ],
+          "contrast": 1.0
+        },
+        "surface0": {
+          "hex": "#11151b",
+          "rgb": [
+            17,
+            21,
+            27
+          ],
+          "oklch": [
+            0.195,
+            0.013,
+            250
+          ],
+          "contrast": 1.07
+        },
+        "surface1": {
+          "hex": "#191f25",
+          "rgb": [
+            25,
+            31,
+            37
+          ],
+          "oklch": [
+            0.235,
+            0.014,
+            250
+          ],
+          "contrast": 1.17
+        },
+        "surface2": {
+          "hex": "#232a30",
+          "rgb": [
+            35,
+            42,
+            48
+          ],
+          "oklch": [
+            0.28,
+            0.015,
+            250
+          ],
+          "contrast": 1.34
+        },
+        "text": {
+          "hex": "#ddd7ca",
+          "rgb": [
+            221,
+            215,
+            202
+          ],
+          "oklch": [
+            0.88,
+            0.018,
+            85
+          ],
+          "contrast": 13.61
+        },
+        "subtext1": {
+          "hex": "#afaaa0",
+          "rgb": [
+            175,
+            170,
+            160
+          ],
+          "oklch": [
+            0.74,
+            0.016,
+            85
+          ],
+          "contrast": 8.44
+        },
+        "subtext0": {
+          "hex": "#908c83",
+          "rgb": [
+            144,
+            140,
+            131
+          ],
+          "oklch": [
+            0.64,
+            0.014,
+            85
+          ],
+          "contrast": 5.82
+        },
+        "overlay2": {
+          "hex": "#646a70",
+          "rgb": [
+            100,
+            106,
+            112
+          ],
+          "oklch": [
+            0.52,
+            0.012,
+            250
+          ],
+          "contrast": 3.57
+        },
+        "overlay1": {
+          "hex": "#54595e",
+          "rgb": [
+            84,
+            89,
+            94
+          ],
+          "oklch": [
+            0.46,
+            0.01,
+            250
+          ],
+          "contrast": 2.76
+        },
+        "overlay0": {
+          "hex": "#35383c",
+          "rgb": [
+            53,
+            56,
+            60
+          ],
+          "oklch": [
+            0.34,
+            0.008,
+            250
+          ],
+          "contrast": 1.66
+        },
+        "vermilion": {
+          "hex": "#e57972",
+          "rgb": [
+            229,
+            121,
+            114
+          ],
+          "oklch": [
+            0.695,
+            0.135,
+            25
+          ],
+          "contrast": 6.79
+        },
+        "persimmon": {
+          "hex": "#e18a58",
+          "rgb": [
+            225,
+            138,
+            88
+          ],
+          "oklch": [
+            0.715,
+            0.125,
+            50
+          ],
+          "contrast": 7.41
+        },
+        "kintsugi": {
+          "hex": "#d2a450",
+          "rgb": [
+            210,
+            164,
+            80
+          ],
+          "oklch": [
+            0.745,
+            0.115,
+            80
+          ],
+          "contrast": 8.52
+        },
+        "bamboo": {
+          "hex": "#82b777",
+          "rgb": [
+            130,
+            183,
+            119
+          ],
+          "oklch": [
+            0.725,
+            0.105,
+            140
+          ],
+          "contrast": 8.35
+        },
+        "moss": {
+          "hex": "#6aaf83",
+          "rgb": [
+            106,
+            175,
+            131
+          ],
+          "oklch": [
+            0.695,
+            0.095,
+            155
+          ],
+          "contrast": 7.5
+        },
+        "jade": {
+          "hex": "#5bb7a0",
+          "rgb": [
+            91,
+            183,
+            160
+          ],
+          "oklch": [
+            0.715,
+            0.095,
+            175
+          ],
+          "contrast": 8.11
+        },
+        "mizu": {
+          "hex": "#5cb2c0",
+          "rgb": [
+            92,
+            178,
+            192
+          ],
+          "oklch": [
+            0.715,
+            0.085,
+            210
+          ],
+          "contrast": 7.98
+        },
+        "ai_indigo": {
+          "hex": "#74a0d7",
+          "rgb": [
+            116,
+            160,
+            215
+          ],
+          "oklch": [
+            0.695,
+            0.095,
+            255
+          ],
+          "contrast": 7.2
+        },
+        "fujii": {
+          "hex": "#a190d7",
+          "rgb": [
+            161,
+            144,
+            215
+          ],
+          "oklch": [
+            0.695,
+            0.105,
+            295
+          ],
+          "contrast": 6.96
+        },
+        "sakura": {
+          "hex": "#d292bc",
+          "rgb": [
+            210,
+            146,
+            188
+          ],
+          "oklch": [
+            0.735,
+            0.095,
+            340
+          ],
+          "contrast": 7.97
+        },
+        "ume": {
+          "hex": "#bc85c9",
+          "rgb": [
+            188,
+            133,
+            201
+          ],
+          "oklch": [
+            0.695,
+            0.115,
+            320
+          ],
+          "contrast": 6.82
+        },
+        "sand": {
+          "hex": "#cba478",
+          "rgb": [
+            203,
+            164,
+            120
+          ],
+          "oklch": [
+            0.745,
+            0.075,
+            70
+          ],
+          "contrast": 8.48
+        }
+      }
+    },
+    "kiri": {
+      "name": "Kiri",
+      "type": "dark",
+      "description": "Dim mist \u2014 lifted surfaces and softer contrast for long sessions.",
+      "colors": {
+        "crust": {
+          "hex": "#070a0e",
+          "rgb": [
+            7,
+            10,
+            14
+          ],
+          "oklch": [
+            0.145,
+            0.01,
+            250
+          ],
+          "contrast": 1.11
+        },
+        "mantle": {
+          "hex": "#0c1014",
+          "rgb": [
+            12,
+            16,
+            20
+          ],
+          "oklch": [
+            0.17,
+            0.011,
+            250
+          ],
+          "contrast": 1.07
+        },
+        "base": {
+          "hex": "#13181d",
+          "rgb": [
+            19,
+            24,
+            29
+          ],
+          "oklch": [
+            0.205,
+            0.012,
+            250
+          ],
+          "contrast": 1.0
+        },
+        "surface0": {
+          "hex": "#1c2127",
+          "rgb": [
+            28,
+            33,
+            39
+          ],
+          "oklch": [
+            0.245,
+            0.013,
+            250
+          ],
+          "contrast": 1.1
+        },
+        "surface1": {
+          "hex": "#252b31",
+          "rgb": [
+            37,
+            43,
+            49
+          ],
+          "oklch": [
+            0.285,
+            0.014,
+            250
+          ],
+          "contrast": 1.25
+        },
+        "surface2": {
+          "hex": "#30363d",
+          "rgb": [
+            48,
+            54,
+            61
+          ],
+          "oklch": [
+            0.33,
+            0.015,
+            250
+          ],
+          "contrast": 1.46
+        },
+        "text": {
+          "hex": "#d9d4c9",
+          "rgb": [
+            217,
+            212,
+            201
+          ],
+          "oklch": [
+            0.87,
+            0.016,
+            85
+          ],
+          "contrast": 12.08
+        },
+        "subtext1": {
+          "hex": "#aca79e",
+          "rgb": [
+            172,
+            167,
+            158
+          ],
+          "oklch": [
+            0.73,
+            0.014,
+            85
+          ],
+          "contrast": 7.46
+        },
+        "subtext0": {
+          "hex": "#8c8981",
+          "rgb": [
+            140,
+            137,
+            129
+          ],
+          "oklch": [
+            0.63,
+            0.012,
+            85
+          ],
+          "contrast": 5.11
+        },
+        "overlay2": {
+          "hex": "#676c72",
+          "rgb": [
+            103,
+            108,
+            114
+          ],
+          "oklch": [
+            0.53,
+            0.011,
+            250
+          ],
+          "contrast": 3.37
+        },
+        "overlay1": {
+          "hex": "#575b60",
+          "rgb": [
+            87,
+            91,
+            96
+          ],
+          "oklch": [
+            0.47,
+            0.01,
+            250
+          ],
+          "contrast": 2.61
+        },
+        "overlay0": {
+          "hex": "#3a3d41",
+          "rgb": [
+            58,
+            61,
+            65
+          ],
+          "oklch": [
+            0.36,
+            0.008,
+            250
+          ],
+          "contrast": 1.64
+        },
+        "vermilion": {
+          "hex": "#dd766f",
+          "rgb": [
+            221,
+            118,
+            111
+          ],
+          "oklch": [
+            0.68,
+            0.13,
+            25
+          ],
+          "contrast": 5.86
+        },
+        "persimmon": {
+          "hex": "#da8757",
+          "rgb": [
+            218,
+            135,
+            87
+          ],
+          "oklch": [
+            0.7,
+            0.12,
+            50
+          ],
+          "contrast": 6.45
+        },
+        "kintsugi": {
+          "hex": "#cca051",
+          "rgb": [
+            204,
+            160,
+            81
+          ],
+          "oklch": [
+            0.73,
+            0.11,
+            80
+          ],
+          "contrast": 7.41
+        },
+        "bamboo": {
+          "hex": "#80b175",
+          "rgb": [
+            128,
+            177,
+            117
+          ],
+          "oklch": [
+            0.71,
+            0.1,
+            140
+          ],
+          "contrast": 7.2
+        },
+        "moss": {
+          "hex": "#69a980",
+          "rgb": [
+            105,
+            169,
+            128
+          ],
+          "oklch": [
+            0.68,
+            0.09,
+            155
+          ],
+          "contrast": 6.45
+        },
+        "jade": {
+          "hex": "#5bb19b",
+          "rgb": [
+            91,
+            177,
+            155
+          ],
+          "oklch": [
+            0.7,
+            0.09,
+            175
+          ],
+          "contrast": 6.98
+        },
+        "mizu": {
+          "hex": "#5dacba",
+          "rgb": [
+            93,
+            172,
+            186
+          ],
+          "oklch": [
+            0.7,
+            0.08,
+            210
+          ],
+          "contrast": 6.87
+        },
+        "ai_indigo": {
+          "hex": "#729bcf",
+          "rgb": [
+            114,
+            155,
+            207
+          ],
+          "oklch": [
+            0.68,
+            0.09,
+            255
+          ],
+          "contrast": 6.21
+        },
+        "fujii": {
+          "hex": "#9d8cd0",
+          "rgb": [
+            157,
+            140,
+            208
+          ],
+          "oklch": [
+            0.68,
+            0.1,
+            295
+          ],
+          "contrast": 6.03
+        },
+        "sakura": {
+          "hex": "#cb8eb6",
+          "rgb": [
+            203,
+            142,
+            182
+          ],
+          "oklch": [
+            0.72,
+            0.09,
+            340
+          ],
+          "contrast": 6.87
+        },
+        "ume": {
+          "hex": "#b681c2",
+          "rgb": [
+            182,
+            129,
+            194
+          ],
+          "oklch": [
+            0.68,
+            0.11,
+            320
+          ],
+          "contrast": 5.87
+        },
+        "sand": {
+          "hex": "#c5a077",
+          "rgb": [
+            197,
+            160,
+            119
+          ],
+          "oklch": [
+            0.73,
+            0.07,
+            70
+          ],
+          "contrast": 7.37
+        }
+      }
+    },
+    "washi": {
+      "name": "Washi",
+      "type": "light",
+      "description": "Warm washi paper \u2014 caramel beige surfaces with cool indigo-slate text.",
+      "colors": {
+        "crust": {
+          "hex": "#ab9476",
+          "rgb": [
+            171,
+            148,
+            118
+          ],
+          "oklch": [
+            0.68,
+            0.05,
+            75
+          ],
+          "contrast": 1.37
+        },
+        "mantle": {
+          "hex": "#b9a07e",
+          "rgb": [
+            185,
+            160,
+            126
+          ],
+          "oklch": [
+            0.72,
+            0.055,
+            75
+          ],
+          "contrast": 1.18
+        },
+        "base": {
+          "hex": "#caae88",
+          "rgb": [
+            202,
+            174,
+            136
+          ],
+          "oklch": [
+            0.765,
+            0.06,
+            75
+          ],
+          "contrast": 1.0
+        },
+        "surface0": {
+          "hex": "#d3bb9c",
+          "rgb": [
+            211,
+            187,
+            156
+          ],
+          "oklch": [
+            0.805,
+            0.05,
+            75
+          ],
+          "contrast": 1.14
+        },
+        "surface1": {
+          "hex": "#dcc7ab",
+          "rgb": [
+            220,
+            199,
+            171
+          ],
+          "oklch": [
+            0.84,
+            0.045,
+            75
+          ],
+          "contrast": 1.29
+        },
+        "surface2": {
+          "hex": "#e6d3b9",
+          "rgb": [
+            230,
+            211,
+            185
+          ],
+          "oklch": [
+            0.875,
+            0.04,
+            75
+          ],
+          "contrast": 1.45
+        },
+        "text": {
+          "hex": "#17232f",
+          "rgb": [
+            23,
+            35,
+            47
+          ],
+          "oklch": [
+            0.25,
+            0.028,
+            250
+          ],
+          "contrast": 7.53
+        },
+        "subtext1": {
+          "hex": "#37414b",
+          "rgb": [
+            55,
+            65,
+            75
+          ],
+          "oklch": [
+            0.37,
+            0.022,
+            250
+          ],
+          "contrast": 4.91
+        },
+        "subtext0": {
+          "hex": "#535c65",
+          "rgb": [
+            83,
+            92,
+            101
+          ],
+          "oklch": [
+            0.47,
+            0.018,
+            250
+          ],
+          "contrast": 3.21
+        },
+        "overlay2": {
+          "hex": "#5d646c",
+          "rgb": [
+            93,
+            100,
+            108
+          ],
+          "oklch": [
+            0.5,
+            0.016,
+            250
+          ],
+          "contrast": 2.83
+        },
+        "overlay1": {
+          "hex": "#7c8289",
+          "rgb": [
+            124,
+            130,
+            137
+          ],
+          "oklch": [
+            0.605,
+            0.012,
+            250
+          ],
+          "contrast": 1.83
+        },
+        "overlay0": {
+          "hex": "#a49a8d",
+          "rgb": [
+            164,
+            154,
+            141
+          ],
+          "oklch": [
+            0.69,
+            0.022,
+            75
+          ],
+          "contrast": 1.31
+        },
+        "vermilion": {
+          "hex": "#8d131b",
+          "rgb": [
+            141,
+            19,
+            27
+          ],
+          "oklch": [
+            0.415,
+            0.155,
+            25
+          ],
+          "contrast": 4.43
+        },
+        "persimmon": {
+          "hex": "#852800",
+          "rgb": [
+            133,
+            40,
+            0
+          ],
+          "oklch": [
+            0.415,
+            0.145,
+            50
+          ],
+          "contrast": 4.31
+        },
+        "kintsugi": {
+          "hex": "#724000",
+          "rgb": [
+            114,
+            64,
+            0
+          ],
+          "oklch": [
+            0.42,
+            0.135,
+            80
+          ],
+          "contrast": 4.05
+        },
+        "bamboo": {
+          "hex": "#135600",
+          "rgb": [
+            19,
+            86,
+            0
+          ],
+          "oklch": [
+            0.395,
+            0.13,
+            140
+          ],
+          "contrast": 4.21
+        },
+        "moss": {
+          "hex": "#005827",
+          "rgb": [
+            0,
+            88,
+            39
+          ],
+          "oklch": [
+            0.395,
+            0.12,
+            155
+          ],
+          "contrast": 4.09
+        },
+        "jade": {
+          "hex": "#00553f",
+          "rgb": [
+            0,
+            85,
+            63
+          ],
+          "oklch": [
+            0.38,
+            0.12,
+            175
+          ],
+          "contrast": 4.18
+        },
+        "mizu": {
+          "hex": "#005062",
+          "rgb": [
+            0,
+            80,
+            98
+          ],
+          "oklch": [
+            0.38,
+            0.11,
+            210
+          ],
+          "contrast": 4.27
+        },
+        "ai_indigo": {
+          "hex": "#134b8b",
+          "rgb": [
+            19,
+            75,
+            139
+          ],
+          "oklch": [
+            0.415,
+            0.12,
+            255
+          ],
+          "contrast": 4.12
+        },
+        "fujii": {
+          "hex": "#53388a",
+          "rgb": [
+            83,
+            56,
+            138
+          ],
+          "oklch": [
+            0.415,
+            0.13,
+            295
+          ],
+          "contrast": 4.31
+        },
+        "sakura": {
+          "hex": "#742c60",
+          "rgb": [
+            116,
+            44,
+            96
+          ],
+          "oklch": [
+            0.415,
+            0.12,
+            340
+          ],
+          "contrast": 4.37
+        },
+        "ume": {
+          "hex": "#6c2b7a",
+          "rgb": [
+            108,
+            43,
+            122
+          ],
+          "oklch": [
+            0.415,
+            0.14,
+            320
+          ],
+          "contrast": 4.38
+        },
+        "sand": {
+          "hex": "#6f4100",
+          "rgb": [
+            111,
+            65,
+            0
+          ],
+          "oklch": [
+            0.42,
+            0.1,
+            70
+          ],
+          "contrast": 4.08
+        }
+      }
+    }
+  }
+}

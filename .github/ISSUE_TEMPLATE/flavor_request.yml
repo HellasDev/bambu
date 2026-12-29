@@ -1,0 +1,23 @@
+name: Flavor / integration request
+description: Suggest a new flavor, tool integration or palette change.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [New flavor, New tool integration, Palette adjustment, Documentation]
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe the proposal
+      description: What should it do and why does it fit the Bambu system?
+    validations:
+      required: true
+  - type: textarea
+    id: palette
+    attributes:
+      label: Palette / OKLCH notes (optional)
+      description: If you have OKLCH values or contrast targets, put them here.

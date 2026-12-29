@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key>
+  <string>Bambu Yoru</string>
+  <key>author</key>
+  <string>HellasDev</string>
+  <key>semanticClass</key>
+  <string>theme.dark.bambu.yoru</string>
+  <key>settings</key>
+  <array>
+    <dict>
+      <key>settings</key>
+      <dict>
+        <key>background</key><string>#080d11</string>
+        <key>foreground</key><string>#ddd7ca</string>
+        <key>caret</key><string>#ddd7ca</string>
+        <key>selection</key><string>#191f25</string>
+        <key>selectionForeground</key><string>#ddd7ca</string>
+        <key>lineHighlight</key><string>#11151b</string>
+        <key>gutter</key><string>#080d11</string>
+        <key>gutterForeground</key><string>#54595e</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Comment</string>
+      <key>scope</key><string>comment, punctuation.definition.comment</string>
+      <key>settings</key><dict><key>foreground</key><string>#646a70</string><key>fontStyle</key><string>italic</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>String</string>
+      <key>scope</key><string>string</string>
+      <key>settings</key><dict><key>foreground</key><string>#82b777</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Number / Constant</string>
+      <key>scope</key><string>constant.numeric, constant.language, constant.character</string>
+      <key>settings</key><dict><key>foreground</key><string>#e18a58</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Keyword</string>
+      <key>scope</key><string>keyword, keyword.control</string>
+      <key>settings</key><dict><key>foreground</key><string>#a190d7</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Function</string>
+      <key>scope</key><string>entity.name.function, support.function</string>
+      <key>settings</key><dict><key>foreground</key><string>#74a0d7</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Type / Class</string>
+      <key>scope</key><string>entity.name.type, entity.name.class, support.type, support.class</string>
+      <key>settings</key><dict><key>foreground</key><string>#d2a450</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Operator</string>
+      <key>scope</key><string>keyword.operator</string>
+      <key>settings</key><dict><key>foreground</key><string>#5bb7a0</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Variable / Parameter</string>
+      <key>scope</key><string>variable, variable.parameter</string>
+      <key>settings</key><dict><key>foreground</key><string>#ddd7ca</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Property</string>
+      <key>scope</key><string>variable.other.property, entity.name.tag</string>
+      <key>settings</key><dict><key>foreground</key><string>#5cb2c0</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Special / Macro</string>
+      <key>scope</key><string>entity.name.function.preprocessor, support.function.macro, entity.name.tag</string>
+      <key>settings</key><dict><key>foreground</key><string>#d292bc</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Punctuation</string>
+      <key>scope</key><string>punctuation, meta.brace</string>
+      <key>settings</key><dict><key>foreground</key><string>#cba478</string></dict>
+    </dict>
+    <dict>
+      <key>name</key><string>Invalid</string>
+      <key>scope</key><string>invalid, invalid.illegal</string>
+      <key>settings</key><dict><key>foreground</key><string>#e57972</string></dict>
+    </dict>
+  </array>
+</dict>
+</plist>
