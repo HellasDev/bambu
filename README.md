@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HellasDev/bambu-themes/main/docs/assets/bambu-mark.svg" alt="Bambu logo" width="120">
+  <img src="https://raw.githubusercontent.com/HellasDev/bambu/main/docs/assets/bambu-mark.svg" alt="Bambu logo" width="120">
 </p>
 
 <h1 align="center">Bambu</h1>
@@ -7,7 +7,7 @@
 <p align="center">A production-grade, perceptually uniform color system for terminals, editors and TUIs — inspired by a Japanese bamboo grove at dusk.</p>
 
 <p align="center">
-  <a href="https://github.com/HellasDev/bambu-themes/actions/workflows/ci.yml"><img src="https://github.com/HellasDev/bambu-themes/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/HellasDev/bambu/actions/workflows/ci.yml"><img src="https://github.com/HellasDev/bambu/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
   <a href="docs/palette.md"><img src="https://img.shields.io/badge/palette-OKLCH-8aadf4.svg" alt="OKLCH palette"></a>
 </p>
@@ -18,7 +18,7 @@
   <img src="docs/previews/bambu-washi.svg" alt="Bambu Washi preview" width="32%">
 </p>
 
-<p align="center"><a href="https://hellasdev.github.io/bambu-themes/"><strong>Live showcase →</strong></a> · <a href="docs/palette.md">Palette reference</a></p>
+<p align="center"><a href="https://hellasdev.github.io/bambu/"><strong>Live showcase →</strong></a> · <a href="docs/palette.md">Palette reference</a></p>
 
 ## Flavors
 
@@ -67,9 +67,9 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
-  "HellasDev/bambu-themes",
+  "HellasDev/bambu",
   -- the Neovim colorscheme lives in nvim/, add it to the runtimepath:
-  dir = vim.fn.stdpath("data") .. "/lazy/bambu-themes/nvim",
+  dir = vim.fn.stdpath("data") .. "/lazy/bambu/nvim",
   lazy = false,
   priority = 1000,
   opts = {
@@ -85,9 +85,9 @@ With [lazy.nvim](https://github.com/folke/lazy.nvim):
 Manual install:
 
 ```sh
-git clone https://github.com/HellasDev/bambu-themes ~/dev/bambu-themes
+git clone https://github.com/HellasDev/bambu ~/dev/bambu
 # add the Neovim colorscheme to your runtimepath:
-#   vim.opt.rtp:prepend("~/dev/bambu-themes/nvim")
+#   vim.opt.rtp:prepend("~/dev/bambu/nvim")
 ```
 
 Then:
@@ -170,13 +170,13 @@ require("lualine").setup({ options = { theme = "bambu-yoru" } })
 
 ```sh
 # tmux — source the file for your flavor
-echo 'source-file ~/dev/bambu-themes/tmux/bambu-yoru.conf' >> ~/.tmux.conf
+echo 'source-file ~/dev/bambu/tmux/bambu-yoru.conf' >> ~/.tmux.conf
 
 # fish
 cp fish/bambu-yoru.theme ~/.config/fish/themes/
 
 # fzf — source in your shell rc
-echo 'source ~/dev/bambu-themes/fzf/bambu-yoru.sh' >> ~/.bashrc
+echo 'source ~/dev/bambu/fzf/bambu-yoru.sh' >> ~/.bashrc
 ```
 
 ### delta / eza / starship
@@ -186,7 +186,7 @@ echo 'source ~/dev/bambu-themes/fzf/bambu-yoru.sh' >> ~/.bashrc
 git config --include ~/.config/git/bambu-yoru.gitconfig
 
 # eza — source the env file in your shell rc
-echo 'source ~/dev/bambu-themes/eza/bambu-yoru.sh' >> ~/.bashrc
+echo 'source ~/dev/bambu/eza/bambu-yoru.sh' >> ~/.bashrc
 
 # starship — append the palette definition and set palette = "bambu_yoru"
 cat starship/bambu-yoru.toml >> ~/.config/starship.toml

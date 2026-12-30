@@ -99,7 +99,7 @@ def gen_kitty(pal, flavor):
         "",
         f"## name: Bambu {f['name']}",
         "## license: MIT",
-        "## upstream: https://github.com/HellasDev/bambu-themes",
+        "## upstream: https://github.com/HellasDev/bambu",
         "",
         f"background {g('base')}",
         f"foreground {g('text')}",
